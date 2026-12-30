@@ -1,0 +1,4 @@
+:HL["/tecniestel/_next/static/chunks/3m-a3c3p4k9s1.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"CHfZkx_u44Lgr5nka3SDU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

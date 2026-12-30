@@ -1,0 +1,6 @@
+:HL["/tecniestel/_next/static/chunks/3m-a3c3p4k9s1.css","style"]
+:HL["/tecniestel/_next/static/media/408869cf0d25d9f9-s.p.2svk7cnw5x6df.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"senalizacion-industrial","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"soluciones","h":262208,"c":"$Q2"}]]
+0:{"b":"CHfZkx_u44Lgr5nka3SDU","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

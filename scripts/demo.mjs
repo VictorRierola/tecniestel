@@ -2,7 +2,7 @@
 //   npm run demo                 la genera
 //   npm run demo -- --publicar   la genera y la sube a la rama gh-pages
 import { execFileSync } from "node:child_process";
-import { globSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, globSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
@@ -14,6 +14,11 @@ run(process.execPath, ["node_modules/next/dist/bin/next", "build"], {
 });
 // Next añade dos veces la subcarpeta en la imagen para redes
 for (const file of globSync("out/**/*.html")) writeFileSync(file, readFileSync(file, "utf8").replaceAll("/tecniestel/tecniestel/", "/tecniestel/"));
+// En Windows, Next guarda los datos de precarga en subcarpetas; el navegador los pide con puntos
+for (const file of globSync("out/**/__next.*/**/*.txt")) {
+  const [, base, nested] = file.replaceAll("\\", "/").match(/^(.*?\/__next\.[^/]+)\/(.+)$/);
+  copyFileSync(file, `${base}.${nested.replaceAll("/", ".")}`);
+}
 writeFileSync("out/.nojekyll", ""); // sin esto, GitHub Pages ignora la carpeta _next
 
 if (process.argv.includes("--publicar")) {
